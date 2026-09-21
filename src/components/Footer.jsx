@@ -31,9 +31,7 @@ const Footer = () => {
 
       </div>
 
-      <p className="text-center text-gray-500 pb-6 flex justify-center items-center gap-2">
-        Made with <FaHeart className="text-red-500" /> by Deekshitha
-      </p>
+      
     </footer>
   );
 };
